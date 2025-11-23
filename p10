@@ -1,0 +1,19 @@
+Marks = []
+
+Marks1 = input("Marks1 : ")
+Marks2 = input("Marks2 : ")
+Marks3 = input("Marks3 : ")
+Marks4 = input("Marks4 : ")
+Marks5 = input("Marks5 : ")
+Marks6 = input("Marks6 : ")
+
+Marks.append(Marks1)
+Marks.append(Marks2)
+Marks.append(Marks3)
+Marks.append(Marks4)
+Marks.append(Marks5)
+Marks.append(Marks6)
+print(Marks)
+
+Marks.sort()
+print(Marks)
